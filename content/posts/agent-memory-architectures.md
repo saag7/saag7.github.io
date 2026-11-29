@@ -3,8 +3,7 @@ date = '2026-11-29T16:45:00Z'
 draft = false
 title = 'Agent Memory Architectures Compared: OS Paging, Extraction Layers, Temporal Graphs, and Repo State'
 description = 'A first-principles architectural comparison of how modern AI agents persist, mutate, and retrieve state across long horizons—evaluating Letta, Mem0, Zep, and filesystem memory.'
-categories = ['context-engineering-memory']
-tags = ['context-engineering', 'agent-memory', 'ai-agents', 'system-design']
+tags = ['context-engineering-memory', 'context-engineering', 'agent-memory', 'ai-agents', 'system-design']
 ShowToc = true
 TocOpen = false
 +++
